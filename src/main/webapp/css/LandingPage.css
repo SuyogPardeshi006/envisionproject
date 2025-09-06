@@ -1,0 +1,58 @@
+@charset "UTF-8";
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.bgimagediv{
+    background-image: url(../images/background/Bgimage1.png);
+    background-repeat:no-repeat;
+    background-attachment:scroll;
+  background-size:cover;
+ background-position:center;
+   height:100vh;  
+}
+
+@media(min-width:320px){
+
+.vortexlogoimg{
+      width:90px;
+}
+
+.buttondiv1{
+	padding-top:125%;
+}
+
+}
+
+@media(min-width:768px){
+
+.vortexlogoimg{
+       width:95px;
+}
+
+
+
+.buttondiv1{
+	padding-top:52%;
+}
+
+}
+
+@media(min-width:992px){
+
+.vortexlogoimg{
+    
+     width:90px;
+}
+
+
+.buttondiv1{
+	padding-top:31%;
+}
+
+}
+
+
+

@@ -1,0 +1,58 @@
+@charset "UTF-8";
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+.bgimagediv{
+	background-image:url('../images/background/Bgimage1.png');
+	background-position:center;
+	background-attachment:fixed;
+	background-size:cover;
+	background-repeat:no-repeat;
+	height:35vh;
+	
+}
+
+.paramaindiv{
+	width:90%;
+	margin:0 auto;
+	
+}
+
+
+
+@media(min-width:320px){
+
+.vortexlogoimg{
+    width:90px;  
+}
+
+.aboutpagediv{
+	padding-top:45%;
+}
+}
+
+@media(min-width:768px){
+
+.vortexlogoimg{
+    width:95px;   
+}
+.aboutpagediv{
+	padding-top:20%;
+}
+}
+
+
+@media(min-width:992px){
+
+.vortexlogoimg{
+    width:90px;
+    
+}
+
+.aboutpagediv{
+	padding-top:10%;
+}
+}

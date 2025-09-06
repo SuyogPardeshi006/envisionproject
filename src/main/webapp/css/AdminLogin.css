@@ -1,0 +1,45 @@
+@charset "UTF-8";
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+@media(min-width:320px){
+
+.vortexlogoimg{
+   width:90px; 
+}
+
+.adminlogindiv{
+padding-top:32%!important;	
+}
+
+}
+
+@media(min-width:768px){
+
+.vortexlogoimg{
+    width:95px;  
+}
+.adminlogindiv{
+	padding-top:15%!important;
+}
+
+}
+
+@media(min-width:992px){
+
+.vortexlogoimg{
+    width:90px;
+    
+}
+
+.adminlogindiv{
+	padding-top:10%!important;
+}
+
+
+
+}
